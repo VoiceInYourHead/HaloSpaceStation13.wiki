@@ -1,3 +1,3 @@
-![](https://projectunsc.org/wiki/images/1/1a/Unsclogo.png)
+![](https://projectunsc.org/wiki/images/b/bf/Guides.png)
 
-[[Тест|internal-ref]]
+[[Режимы игры|internal-ref]]
