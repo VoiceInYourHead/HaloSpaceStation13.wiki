@@ -12,7 +12,7 @@
 ![](https://projectunsc.org/wiki/images/1/1a/Unsclogo.png)
 
 * [[Роли|]]
-* [[Экипировка|]]
+* [[Экипировка|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Экипировка]]
 * [[Космо-закон|]]
 * [[Структура управления и схема передачи полномочий в чрезвычайных ситуациях|]]
 
