@@ -19,7 +19,7 @@
 ![](https://projectunsc.org/wiki/images/3/36/Covenantlogo.png)
 
 * [[Роли|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Роли-Ковенанта]]
-* [[Экипировка|Экипировка-Ковенанта]]
+* [[Экипировка|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Экипировка-Ковенанта]]
 * [[Иерархия|]]
 
 ![](https://projectunsc.org/wiki/images/5/5f/URF.png)
