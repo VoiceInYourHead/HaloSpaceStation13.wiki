@@ -7,7 +7,7 @@
    * [[Химия]]
 * [[Управление техникой, её починка и сборка отдельных экземпляров|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Управление-техникой,-её-починка-и-сборка-отдельных-экземпляров]]
 * [[Лор, даты, истории станций, кораблей и планет|]]
-   *[[UNSC Light Brigade || https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/UNSC-Light-Brigade]]
+   * [[UNSC Light Brigade || https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/UNSC-Light-Brigade]]
 * [[Игровой сленг, расшифровка аббревиатур|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Игровой-сленг,-расшифровка-аббревиатур]]
 
 ![](https://projectunsc.org/wiki/images/1/1a/Unsclogo.png)
