@@ -14,7 +14,7 @@
 * [[Роли|]]
 * [[Экипировка|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Экипировка-ККОН]]
 * [[Космо-закон|]]
-* [[Структура управления и схема передачи полномочий в чрезвычайных ситуациях|]]
+* [[Структура управления и схема передачи полномочий в чрезвычайных ситуациях|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Структура-управления-и-схема-передачи-полномочий-в-чрезвычайных-ситуациях]]
 
 ![](https://projectunsc.org/wiki/images/3/36/Covenantlogo.png)
 
