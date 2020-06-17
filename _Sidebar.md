@@ -21,7 +21,7 @@
 
 * [[Роли|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Роли-Ковенанта]]
 * [[Экипировка|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Экипировка-Ковенанта]]
-* [[Иерархия|Иерархия-Ковенанта]]
+* [[Иерархия|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Иерархия-Ковенанта]]
 
 ![](https://projectunsc.org/wiki/images/5/5f/URF.png)
 
