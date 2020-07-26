@@ -3,7 +3,7 @@
 
 ## Изображение корабля
 
-![](https://cdn.discordapp.com/attachments/722030168058757182/736917170138906676/UNSC_LB_v2.0.png)
+![](https://cdn.discordapp.com/attachments/722030168058757182/736928221039427655/UNSC_LB_v3.0.png)
 
 ### Характеристики
 > Название: UNSC Light Brigade
