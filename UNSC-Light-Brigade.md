@@ -3,7 +3,7 @@
 
 ## Изображение корабля
 
-![](https://projectunsc.org/wiki/images/8/84/UNSC_Light_Brigadev2.png)
+![](https://cdn.discordapp.com/attachments/722030168058757182/736917170138906676/UNSC_LB_v2.0.png)
 
 ### Характеристики
 > Название: UNSC Light Brigade
