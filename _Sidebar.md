@@ -9,6 +9,7 @@
 * [[Лор, даты, истории станций, кораблей и планет|]]
    * [[UNSC Light Brigade |UNSC-Light-Brigade]]
    * [[CRS Unyielding Transgression |CRS-Unyielding-Transgression]]
+   * [[Карты станций, кораблей и планет|Карты]]
 * [[Игровой сленг, расшифровка аббревиатур|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Игровой-сленг,-расшифровка-аббревиатур]]
 
 ![](https://projectunsc.org/wiki/images/1/1a/Unsclogo.png)
