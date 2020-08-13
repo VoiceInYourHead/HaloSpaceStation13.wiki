@@ -6,6 +6,7 @@
    * [[Хирургия]]
    * [[Химия]]
 * [[Управление техникой, её починка и сборка отдельных экземпляров|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Управление-техникой,-её-починка-и-сборка-отдельных-экземпляров]]
+* [[Управление космическими кораблями|Управление-кораблем]]
 * [[Лор, даты, истории станций, кораблей и планет|]]
    * [[UNSC Light Brigade |UNSC-Light-Brigade]]
    * [[CRS Unyielding Transgression |CRS-Unyielding-Transgression]]
