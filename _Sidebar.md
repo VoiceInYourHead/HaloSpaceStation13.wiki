@@ -1,5 +1,6 @@
 ![](https://projectunsc.org/wiki/images/b/bf/Guides.png)
 
+* [[Новичкам|Для-новичков]]
 * [[Режимы игры|https://github.com/VoiceInYourHead/HaloSpaceStation13/wiki/Режимы-игры]]
 * [[Советы и шпоры|]]
 * [[Медицина|]]
